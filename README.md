@@ -12,6 +12,7 @@ Cooked (over‑cooked)
 
 This model serves as the visual perception core of a feedback temperature control system, achieving 95.5% accuracy, 93.6% recall, and 96.1% mAP50 on our scallop doneness dataset. It provides real‑time doneness information that enables automatic adjustment of the water‑bath temperature, ensuring consistent product quality while reducing manual intervention. Designed for deployment on edge‑class hardware, it achieves < 50 ms inference per image with a lightweight footprint, making it suitable for high‑speed production environments.
 
+You can find all the improved modules in the improved_modules/ folder.
 
 
 🖼️ Detection Results
@@ -32,57 +33,12 @@ This model serves as the visual perception core of a feedback temperature contro
 
 
 
-📁 Project Structure
-
-
-
-├── improved_modules/     # All custom improvement modules
-
-├── models/               # Model definitions
-
-├── engine/               # Training and inference engine
-
-├── cfg/                  # Configuration files
-
-├── utils/                # Utility functions
-
-├── hub/                  # Pretrained model hub
-
-├── data/                 # Data loading utilities
-
-├── data.yaml             # Dataset configuration
-
-├── train.py              # Training script
-
-├── detect.py             # Detection/inference script
-
-└── __init__.py           # Package initialization
-
-
-
-🚀 Training & Inference
-
-Before running training or inference, please modify the dataset path in `data.yaml` to point to your own dataset location.
-
-Model configuration: architecture details are defined in SDD-RT-DETR.yaml.
-
-Custom modules: all improved components (HierarchicalRepBlock, AIFI-EDFFN, EfficientBalanceFusionModule, Converse2DC3, Wise-DIoU) are placed in the improved_modules/ folder.
-
-Training: run train.py to start training on your dataset.
-
-Inference: run detect.py for detection on images or video streams.
-
-
 
 
 📝 Citation
 
 If you find this work useful, please consider citing our repository.
 
-
-
-📁 Sample Images: A subset of 50 images from the scallop doneness dataset is available at this link.
-[https://pan.baidu.com/s/1xOBTdDK4UGetyuL5eng0Ig?pwd=7j8s]
 
 
 
